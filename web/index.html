@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EcoClasificador · papel, plástico y metal</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="fondo" aria-hidden="true"></div>
+  <main>
+    <header class="cabecera">
+      <div class="marca">
+        <svg viewBox="0 0 48 48" class="logo" aria-hidden="true">
+          <rect width="48" height="48" rx="14" fill="var(--acento)"/>
+          <path d="M24 11l5 8.6h-3.4l3.9 6.7M30.2 31.5h-9.9l-1.7-2.9M17.8 27.2l-2.7-4.6 4.6-7.9" fill="none" stroke="#06210f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>EcoClasificador</span>
+      </div>
+      <div class="chips">
+        <span id="estado" class="chip">Cargando modelo…</span>
+        <span id="exactitud" class="chip chip-suave" hidden></span>
+        <button id="voz" class="chip boton-voz" type="button" aria-pressed="true" title="Activar o silenciar la voz">🔊 Voz activada</button>
+      </div>
+    </header>
+
+    <section class="presentacion">
+      <span class="sobrelinea">CLASIFICACIÓN INTELIGENTE DE RESIDUOS</span>
+      <h1>¿De qué material es?</h1>
+      <p>Sube o arrastra una foto y una red neuronal (CNN) te dirá si es <b>metal</b>, <b>papel</b> o <b>plástico</b>. Todo se procesa en tu navegador: la foto no sale de tu equipo.</p>
+    </section>
+
+    <label id="zona" class="zona" for="archivo" tabindex="0">
+      <input type="file" id="archivo" accept="image/*" disabled>
+      <svg viewBox="0 0 24 24" class="icono-subir" aria-hidden="true"><path d="M12 16V4m0 0l-4 4m4-4l4 4M4 15v3a2 2 0 002 2h12a2 2 0 002-2v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <strong>Elige una foto</strong>
+      <span>o arrástrala aquí · JPG, PNG, WEBP</span>
+    </label>
+
+    <section id="resultado" class="resultado" hidden aria-live="polite">
+      <figure class="foto"><img id="vista" alt="Vista previa de la foto elegida"></figure>
+      <div class="panel">
+        <p class="etiqueta">Material detectado</p>
+        <div class="titular">
+          <span id="insignia" class="insignia"></span>
+          <p id="clase" class="clase">—</p>
+        </div>
+        <p id="puntuacion" class="puntuacion"></p>
+        <p id="aviso" class="aviso" hidden></p>
+        <p class="detalle-titulo">Probabilidad por material</p>
+        <div id="barras" class="barras"></div>
+      </div>
+    </section>
+
+    <footer>SENATI · CFP Huánuco · Trabajo integrador PIAD-528 · TensorFlow.js</footer>
+  </main>
+
+  <script src="tf.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

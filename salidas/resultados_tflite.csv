@@ -1,0 +1,16 @@
+imagen,real,prediccion,puntuacion,tiempo_ms
+Origen-de-los-metales-1.jpeg,metal,papel,0.3525,1.73
+trashnet_03.jpg,metal,papel,0.3489,0.47
+trashnet_07.jpg,metal,papel,0.3472,0.43
+trashnet_08.jpg,metal,papel,0.3457,0.53
+trashnet_16.jpg,metal,papel,0.3485,0.51
+trashnet_02.jpg,papel,papel,0.3388,0.96
+trashnet_03.jpg,papel,papel,0.3549,1.37
+trashnet_04.jpg,papel,papel,0.3544,0.47
+trashnet_13.jpg,papel,papel,0.3423,0.42
+trashnet_17.jpg,papel,papel,0.3446,0.44
+images.jpg,plastico,papel,0.3484,0.56
+trashnet_01.jpg,plastico,papel,0.3434,0.42
+trashnet_02.jpg,plastico,papel,0.3412,0.59
+trashnet_06.jpg,plastico,papel,0.3458,0.72
+trashnet_07.jpg,plastico,papel,0.3423,0.64
